@@ -1,0 +1,6 @@
+{
+  "name": "Taskflow — Flutter To-Do App & Codomax Module 02 Kit",
+  "description": "Interactive preview and complete Flutter/Dart source kit for the Codomax Digital Solutions Module 02 To-Do Mobile Application internship project.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
